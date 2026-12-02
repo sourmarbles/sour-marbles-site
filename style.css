@@ -1,0 +1,8 @@
+body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Rounded",system-ui,sans-serif;margin:0;background:#3a0f66;color:#fff}
+main{max-width:680px;margin:0 auto;padding:48px 24px 64px}
+h1{font-size:34px;margin:0 0 4px;color:#ffe04d}
+h2{font-size:21px;margin:32px 0 6px;color:#ffe04d}
+.lede{opacity:.85;margin:0 0 24px}
+a{color:#ffe04d}
+.card{background:rgba(255,255,255,.08);border-radius:16px;padding:18px 20px;margin:16px 0}
+footer{opacity:.6;font-size:14px;margin-top:40px}
